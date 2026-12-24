@@ -12,7 +12,7 @@ hollerBack (x:xs) = toUpper x : hollerBack xs
 
 {-
 Utilidad: Recibe un número en sistema decimal y devuelve el número en sistema binario
-Ejemplo: decimalBinario 10 = 1101
+Ejemplo: decimalBinario 13 = 1101
 -}
 
 decimalBinario :: Int -> [Int]
