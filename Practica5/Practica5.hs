@@ -4,7 +4,7 @@ import Data.Char (toUpper)
 
 {-
 Utilidad: Recibe una palabra en minúsculas y la devuelve pero en mayúsculas
-Ejemplo: hollerBack haskell = HASKELL
+Ejemplo: hollerBack "haskell" = "HASKELL"
 -}
 hollerBack :: String -> String
 hollerBack [] = []
