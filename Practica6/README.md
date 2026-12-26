@@ -7,7 +7,20 @@ como busqueda, orden, convertir una lista en un arbol, etc. Realizando sus debid
 
 ## Actividad 1: Representación de Árboles con Mermaid
 
-‘‘‘ mermaid
+### Árbol 1
+```mermaid
 graph TB
--- AB 5 ((Ab 7 (Ab 2 Vacio)) (Ab 3 (Ab 9 (Ab 4 Vacio))))
-‘‘‘
+    A((5))
+    B((7))
+    C((3))
+    D((2))
+    E((9))
+    F((4))
+
+    A --> B
+    A --> C
+    B --> D
+    C --> E
+    E --> F
+```
+### Árbol 2
