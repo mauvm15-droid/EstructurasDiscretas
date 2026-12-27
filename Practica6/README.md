@@ -57,15 +57,11 @@ graph TB
     C((3))
     D((VACIO))
     E((5))
-    F((VACIO))
-    G((VACIO))
 
     A --> B
     A --> C
     C --> D
     C --> E
-    E --> F
-    E --> G
 ```
 ### Árbol 4
 ```mermaid
@@ -75,30 +71,22 @@ graph TB
     C((6))
     D((12))
     E((VACIO))
-    F((VACIO))
-    G((VACIO))
-    H((11))
-    I((10))
-    J((VACIO))
-    K((VACIO))
-    L((VACIO))
-    M((VACIO))
+    F((11))
+    G((10))
+    H((VACIO))
+    I((VACIO))
 
     A --> B
     A --> C
     B --> D
     B --> E
-    D --> F
-    D --> G
-    C --> H
-    C --> I
-    H --> J
-    H --> K
-    I --> L
-    I --> M
+    C --> F
+    C --> G
+    F --> H
+    F --> I
 ```
 
-### Árbol 4
+### Árbol 5
 ```mermaid
 graph TB
     A((8))
@@ -106,29 +94,17 @@ graph TB
     C((15))
     D((1))
     E((7))
-    F((4))
-    G((VACIO))
-    H((VACIO))
-    I((2))
-    J((VACIO))
-    K((VACIO))
-    L((VACIO))
-    M((VACIO))
-    N((VACIO))
-    O((VACIO))
+    F((VACIO))
+    G((4))
+    H((2))
+    I((VACIO))
 
     A --> B
     A --> C
     B --> D
     B --> E
-    D --> G
     D --> F
-    F --> I
-    F --> H
-    I --> J
-    I --> K
-    E --> L
-    E --> M
-    C --> N
-    C --> O
+    D --> G
+    G --> H
+    G --> I
 ```
