@@ -73,8 +73,6 @@ graph TB
     E((VACIO))
     F((11))
     G((10))
-    H((VACIO))
-    I((VACIO))
 
     A --> B
     A --> C
@@ -82,8 +80,6 @@ graph TB
     B --> E
     C --> F
     C --> G
-    F --> H
-    F --> I
 ```
 
 ### Árbol 5
@@ -97,7 +93,6 @@ graph TB
     F((VACIO))
     G((4))
     H((2))
-    I((VACIO))
 
     A --> B
     A --> C
@@ -106,5 +101,4 @@ graph TB
     D --> F
     D --> G
     G --> H
-    G --> I
 ```
