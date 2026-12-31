@@ -35,15 +35,17 @@ agregaEstacion estacionAgg (x:xs) = x : agregaEstacion estacionAgg xs
 
 
 trayecto :: [String] -> String -> String -> [String]
+trayecto [] _ _ = []
 trayecto (x:xs) est1 est2
-    | x == est1 = calculaTrayecto xs est2
-    | x == est2 = calculaTrayecto xs est1
+    | x == est1 = x : llegaHasta xs est2
+    | x == est2 = x : llegaHasta xs est1
     | otherwise = trayecto xs est1 est2
 
-calculaTrayecto :: [String] -> String -> [String]
-calculaTrayecto (x:xs) llegada 
-    | x == llegada = []
-    | otherwise = x : calculaTrayecto xs llegada
+llegaHasta :: [String] -> String -> [String]
+llegaHasta [] _ = []
+llegaHasta (x:xs) destino
+    | x /= destino = [x] ++ llegaHasta xs destino
+    | otherwise    = [x]
 
 
 
